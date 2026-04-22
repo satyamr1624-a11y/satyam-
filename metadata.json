@@ -1,0 +1,6 @@
+{
+  "name": "Chrono Tic-Tac-Toe",
+  "description": "A polished, responsive Tic-Tac-Toe game with a modern aesthetic, featuring local multiplayer and a simple AI opponent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
